@@ -293,3 +293,4 @@ python main.py "F:\单井资料筛选" --well-batch-to-template --recursive -d "
 python main.py "F:\单井资料筛选" --well-batch-to-template --recursive -d "output_dir" --template "config/试油地质总结报告.xlsx" --template-output "output/试油汇总.xlsx" --workers 8 --well-workers 4 --reset-resume
 执行对账补齐并增量填表
 python main.py "F:\单井资料筛选" --reconcile-and-fill --recursive -d "output_dir" --markdown-root "output_dir" --template "config/试油地质总结报告.xlsx" --template-output "output/试油汇总.xlsx" --workers 8 --well-workers 4"# jing" 
+"# jing" 
